@@ -233,7 +233,7 @@ def _set_key() -> int:
     from sellbird.dashboard import _write_env_file
 
     _write_env_file({"ANTHROPIC_API_KEY": key})
-    print("Saved. Restart the container to use it: docker compose restart sellbird")
+    print("Saved. Restart the container to use it: docker restart sellbird")
     return 0
 
 
